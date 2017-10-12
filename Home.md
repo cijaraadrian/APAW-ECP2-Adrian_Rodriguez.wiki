@@ -39,7 +39,7 @@ Ejemplo
 
 en el body va el id del invoice asociado, de el se sacaran los shopping
 
-Salida : 201 CREATED
+Salida : 200 OK
 [{clientInvoice:null,idInvoice:1,idShopping:1}, {clientInvoice:null,idInvoice:1,idShopping:2}]
 
 Excepcion si el invoice no existe o no es valido
@@ -54,10 +54,38 @@ Ejemplo
 
 en el body va el id del invoice asociado, del que saldra el id y el cliente al body
 
-Salida : 201 CREATED
+Salida : 200 OK
 [{IdInvoice:1,Clientname:Cliente_upm}]
 
 si el invoice es incorrecto  devolvera una excepcion ,sino existe devolvera un mensaje de no existe.
+
+## Quinta peticion : 
+
+Put de nombre de cliente al Invoice
+
+Ejemplo 
+**Put \invoice body=1:NOMBRE_CLIENtE**
+
+en el body va el id del invoice asociado,y el nombre a ingresar.
+Salida : 200 OK
+[{IdInvoice:1,Clientname:Cliente_upm}]
+
+si el invoice es incorrecto  devolvera una excepcion ,sino existe devolvera un mensaje de no existe.
+
+## Sexta peticion : 
+
+Delete de nombre Invoice
+
+Ejemplo 
+**Delete \invoice body=1**
+
+en el body va el id del invoice asociado,y el nombre a ingresar.
+Salida : 204 OK
+si el invoice es incorrecto  devolvera una excepcion.
+
+
+
+
 
 
 
